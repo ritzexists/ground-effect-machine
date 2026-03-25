@@ -1,4 +1,0 @@
-Title
-=====
-
-Slide 1

@@ -1,5 +1,5 @@
 {
-  "name": "GEM: Ground Effect Machine",
-  "description": "An interactive web editor and live viewer for GEM presentations, featuring a Monaco-based IDE and visual slide editor.",
+  "name": "G.E.M.: Ground Effect Machine",
+  "description": "An interactive web editor and live viewer for presentations based on prezentprogramo (hovercraft fork), using Pyodide.",
   "requestFramePermissions": []
 }
